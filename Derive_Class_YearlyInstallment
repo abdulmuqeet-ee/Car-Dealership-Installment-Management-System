@@ -1,0 +1,33 @@
+class YearlyInstallment : public DealerShip {
+private:
+    int years;
+
+public:
+    YearlyInstallment() {
+        while (true) {
+            cout << "\nChoose Installment Tenure (5, 10, or 15 years): ";
+            cin >> years;
+            if (years == 5 || years == 10 || years == 15) {
+                months = years * 12;
+                break;
+            }
+            cout << "Invalid choice! Please select 5, 10, or 15.\n";
+        }
+        calculateMonthlyPayment();
+    }
+
+        double calculateMonthlyPayment() override {
+            totalPayable = price + (price * interestRate * years);
+            monthlyPayment = totalPayable / months;
+            return monthlyPayment;
+        }
+        void displayDetails() override {
+            cout << "\n========= YEARLY INSTALLMENT SUMMARY =========\n";
+            cout << "Customer: " << customerName << " (CNIC: " << CNIC << ")\n";
+            cout << "Vehicle: " << carCompany << " " << carName << " [" << selectedCarID << "]\n";
+            cout << "original Price: Pkr/." << fixed << setprecision(0) << price << endl;
+            cout << "Plan: " << years << " Years (" << months << " months)\n";
+            cout << "Total Payable (with markup): Pkr/." << totalPayable << endl;
+            cout << "Monthly Installment: Pkr/." << monthlyPayment << endl;
+        }
+    };
