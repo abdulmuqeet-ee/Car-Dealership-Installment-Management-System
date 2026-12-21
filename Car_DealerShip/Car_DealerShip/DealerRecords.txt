@@ -1,0 +1,80 @@
+========================================
+Plan Type: Yearly Installment
+Customer: abdullah | CNIC: 123
+Vehicle: Lexus LX570 [8]
+Base Price: Pkr/.70000000
+Duration: 180 months
+Monthly Installment: Pkr/.972222
+Total Payable: Pkr/.175000000
+========================================
+
+========================================
+Plan Type: Custom Installment
+Customer: abdullah | CNIC: 123
+Vehicle: BYD Shark [7]
+Base Price: Pkr/.22000000
+Duration: 48 months
+Monthly Installment: Pkr/.500000
+Total Payable: Pkr/.24000000
+========================================
+
+========================================
+Plan Type: Yearly Installment Plan
+Customer: abdullah | CNIC: 123
+Vehicle: Toyota Crown [3]
+Base Price: Pkr/.40000000
+Duration: 120 months
+Monthly Installment: Pkr/.666667
+Total Payable: Pkr/.80000000
+========================================
+
+========================================
+Plan Type: Custom Monthly Budget Plan
+Customer: qasim | CNIC: 456
+Vehicle: Lexus LX570 [8]
+Base Price: Pkr/.70000000
+Duration: 77 months
+Monthly Installment: Pkr/.1000000
+Total Payable: Pkr/.77000000
+========================================
+
+========================================
+Plan Type: Yearly Installment Plan
+Customer: QWERTY | CNIC: 123
+Vehicle: Toyota Crown [3]
+Base Price: Pkr/.40000000
+Duration: 120 months
+Monthly Installment: Pkr/.666667
+Total Payable: Pkr/.80000000
+========================================
+
+========================================
+Plan Type: Custom Monthly Budget Plan
+Customer: abd | CNIC: 345
+Vehicle: BYD Shark [7]
+Base Price: Pkr/.22000000
+Duration: 24 months
+Monthly Installment: Pkr/.1000000
+Total Payable: Pkr/.24000000
+========================================
+
+========================================
+Plan Type: Yearly Installment Plan
+Customer: abd | CNIC: 123
+Vehicle: BYD Shark [7]
+Base Price: Pkr/.22000000
+Duration: 180 months
+Monthly Installment: Pkr/.305556
+Total Payable: Pkr/.55000000
+========================================
+
+========================================
+Plan Type: Custom Monthly Budget Plan
+Customer: abd | CNIC: 123
+Vehicle: BYD Shark [7]
+Base Price: Pkr/.22000000
+Duration: 24 months
+Monthly Installment: Pkr/.1000000
+Total Payable: Pkr/.24000000
+========================================
+

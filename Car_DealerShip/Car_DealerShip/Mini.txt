@@ -1,0 +1,4 @@
+9 Suzuki Mehran 2000000
+10 Suzuki Swift 4800000
+11 Kia Picanto 5000000
+12 Toyota Aqua 6000000

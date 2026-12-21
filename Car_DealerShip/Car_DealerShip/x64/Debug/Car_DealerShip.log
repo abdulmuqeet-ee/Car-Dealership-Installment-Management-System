@@ -1,0 +1,14 @@
+﻿  main.cpp
+C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(97,9): error C2352: 'DealerShip::printCategory': a call of a non-static member function requires an object
+      C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(16,10):
+      see declaration of 'DealerShip::printCategory'
+  
+C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(98,9): error C2352: 'DealerShip::printCategory': a call of a non-static member function requires an object
+      C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(16,10):
+      see declaration of 'DealerShip::printCategory'
+  
+C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(99,9): error C2352: 'DealerShip::printCategory': a call of a non-static member function requires an object
+      C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(16,10):
+      see declaration of 'DealerShip::printCategory'
+  
+C:\Users\USER\Desktop\Abdullah's Folder\Car_DealerShip\Car_DealerShip\main.cpp(177,47): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
