@@ -1,0 +1,43 @@
+int main() {
+    DealerShip::showInventory();
+    int choice;
+    while (true) {
+    cout << "\nSelect Installment Plan Type:\n";
+    cout << "1. Yearly Plan (5, 10, or 15 Years)\n";
+    cout << "2. Custom Monthly Budget Plan\n";
+    cout << "3. Show Ongoing Plans\n";
+    cout << "4. Exit\n";
+    cout << "Enter choice (1, 2, 3, or 4): ";
+    cin >> choice;
+
+    if (choice == 4) {
+        cout << "Exiting the program. Goodbye!\n";
+        break;
+    }
+    else if (choice == 3) {
+        DealerShip::showOngoingPlans();
+        continue;
+    }
+    if (choice == 1 || choice == 2) {
+        DealerShip* CustomerPlan = nullptr;
+
+        if (choice == 1) {
+            CustomerPlan = new YearlyInstallment();
+            CustomerPlan->displayDetails();
+            CustomerPlan->saveRecordToFile("Yearly Installment Plan");
+        }
+
+        if (choice == 2) {
+            CustomerPlan = new CustomInstallment();
+            CustomerPlan->displayDetails();
+            CustomerPlan->saveRecordToFile("Custom Monthly Budget Plan");
+        }
+        else {
+            cout << "Invalid Choice, Try Again!" << endl;
+        }
+        delete CustomerPlan;
+
+    }
+}
+    return 0;
+}
