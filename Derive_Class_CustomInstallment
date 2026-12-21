@@ -1,0 +1,35 @@
+class CustomInstallment : public DealerShip {
+public:
+    CustomInstallment() {
+        double maxTenureTotal = price + (price * interestRate * 15);
+        double minMonthlyAllowed = maxTenureTotal / 180.0;
+
+        while (true) {
+            cout << "\nMinimum monthly installment (15-year limit): Pkr/."
+                << fixed << setprecision(0) << minMonthlyAllowed << endl;
+            cout << "Enter the monthly amount you can pay: Pkr/.";
+            cin >> monthlyPayment;
+
+            if (monthlyPayment >= minMonthlyAllowed && monthlyPayment <= price) {
+                break;
+            }
+            cout << "Amount rejected! Your monthly payment must be at least Pkr/."<< minMonthlyAllowed << " so the plan does not exceed 15 years.\n";
+        }
+        calculateMonthlyPayment();
+    }
+    double calculateMonthlyPayment() override {
+        months = (price * (1 + interestRate)) / monthlyPayment;
+        if (months < 1) months = 1;
+        totalPayable = monthlyPayment * months;
+        return monthlyPayment;
+    }
+    void displayDetails() override {
+        cout << "\n========= CUSTOM INSTALLMENT SUMMARY =========\n";
+        cout << "Customer: " << customerName << " (CNIC: " << CNIC << ")\n";
+        cout << "Vehicle: " << carCompany << " " << carName << " [" << selectedCarID << "]\n";
+        cout << "Original Price: Pkr/." << fixed << setprecision(0) << price << endl;
+        cout << "Your Monthly Payment: Pkr/." << monthlyPayment << endl;
+        cout << "Estimated Duration: " << months << " months\n";
+        cout << "Total Payable: Pkr/." << totalPayable << endl;
+    }
+};
